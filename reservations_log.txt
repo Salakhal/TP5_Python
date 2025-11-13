@@ -1,0 +1,4 @@
+[2025-11-13 09:05:24]  Erreur : Nom du client requis.
+[2025-11-13 09:05:24]  Réservation confirmée pour Salma (3 places) — ID: 6f284010
+[2025-11-13 09:05:24]  Réservation confirmée pour Ali (2 places) — ID: fb655263
+[2025-11-13 09:05:24]  Capacité atteinte — Youssef ajouté à la file d’attente (ID: a74b46cc)

@@ -1,0 +1,9 @@
+Montant nÃ©gatif non autorisÃ©.
+2025-11-13 09:18:57.613025 - Fichier introuvable: inexistant.csv
+2025-11-13 09:18:57.634837 - Ligne 1 invalide: ['1', 'Stylo']
+2025-11-13 09:18:57.657388 - Ligne 2 prix négatif ou nul: -5
+2025-11-13 09:18:57.683191 - Ligne 2 prix non numérique: abc
+2025-11-13 09:19:07.032563 - Fichier introuvable: inexistant.csv
+2025-11-13 09:19:07.043512 - Ligne 1 invalide: ['1', 'Stylo']
+2025-11-13 09:19:07.051766 - Ligne 2 prix négatif ou nul: -5
+2025-11-13 09:19:07.061486 - Ligne 2 prix non numérique: abc
